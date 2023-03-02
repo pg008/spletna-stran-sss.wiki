@@ -1,1 +1,0 @@
-Navodila za urejanje spletne strani.
