@@ -49,7 +49,7 @@ Poleg tega so na voljo še polja `nosilec`, `vrsta` (delavnica ali predavanje), 
 
 **Spremljevalno gradivo** naložimo v mapo `gradiva` znotraj mape dogodka, **spremljevalne slike** pa v mapo `slike`. Prva izmed slik se prikaže na strani domov, ostale pa le na strani dogodka.
 
-Celotna mape za dogodek izgleda tako:
+Celotna mapa za dogodek izgleda tako:
 ```
 aktivni pouk elektrostatika/
 ├── index.md
