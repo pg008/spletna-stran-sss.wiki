@@ -1,27 +1,27 @@
 # Struktura map
 ```
 .
-└── content/                                   (1)
-    ├── gradiva_za_pouk/                       (2)
-    │   ├── index.md                           (3)
-    │   └── gradiva/                           (4)
+└── content/                                       (1)
+    ├── gradiva_za_pouk/                           (2)
+    │   ├── index.md                               (3)
+    │   └── gradiva/                               (4)
     │       ├── Delo in energija.docx
     │       ├── Elektricna vezja.docx
     │       └── ...
-    ├── dogodki/                               (5)
+    ├── dogodki/                                   (5)
     │   ├── 06_07/
     │   ├── ...
-    │   └── 22_23/                             (6)
-    │       ├── _index.md                      (7)
-    │       ├── gradiva/                       (8)
-    │       │   ├── _index.md                  (9)
+    │   └── 22_23/                                 (6)
+    │       ├── _index.md                          (7)
+    │       ├── gradiva/                           (8)
+    │       │   ├── _index.md                      (9)
     │       │   ├── Prvo gradivo.docx
     │       │   └── ...
-    │       ├── prva delavnica/                (10)
-    │       │   ├── index.md                   (11)
-    │       │   ├── gradiva/                   (12)
+    │       ├── prva delavnica/                    (10)
+    │       │   ├── index.md                       (11)
+    │       │   ├── gradiva/                       (12)
     │       │   │   └── gradivo za delavnico.pdf
-    │       │   └── slike/                     (13)
+    │       │   └── slike/                         (13)
     │       │       └── slika o delavnici.jpg
     │       ├── druga delavnica/
     │       └── ...
@@ -94,7 +94,7 @@ prikaže tudi na strani _Arhiv_ (stran se seveda posodobi šele ko jo zgradimo).
 
 Poleg tega so na voljo še polja `nosilec`, `vrsta` (delavnica ali predavanje), `kraj` in `kratek_opis` (se prikaže na strani domov).
 
-**Spremljevalno gradivo** naložimo v mapo `gradiva` znotraj mape dogodka, **spremljevalne slike** pa v mapo `slike`.
+**Spremljevalno gradivo** naložimo v mapo `gradiva` znotraj mape dogodka, **spremljevalne slike** pa v mapo `slike`. Prva izmed slik se prikaže na strani domov, ostale pa le na strani dogodka.
 
 Celotna mape za dogodek izgleda tako:
 ```
@@ -108,3 +108,4 @@ aktivni pouk elektrostatika/
     ├── slika o delavnici.jpg
     └── ...
 ```
+**Po spremembah ne pozabimo zgraditi strani!**
