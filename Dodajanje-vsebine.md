@@ -1,5 +1,23 @@
 # Nalaganje gradiv za pouk
-Gradiva enostavno naložimo v mapo `content/gradiva_za_pouk/gradiva`. **Po spremembah ne pozabimo zgraditi strani!**
+Gradiva enostavno naložimo v mapo `content/gradiva_za_pouk/gradiva`. Če želimo določiti poglavje ali spremeniti ime za prikaz na spletni strani, v datoteki `content/gradiva_za_pouk/index.md` dodamo ustrezne parametre v polju _resources_.
+
+Zgled:
+```yaml
+...
+resources:
+    - title: Prvi zakon termodinamike
+      src: gradiva/1ZTd.docx
+      params:
+        poglavje: Termodinamika
+    - src: "gradiva/Delo in energija.docx"
+      params:
+        poglavje: Termodinamika
+    - src: "gradiva/Elektricna vezja 1.docx"
+      params:
+        poglavje: Elektrika in magnetizem
+...
+```
+**Po spremembah ne pozabimo zgraditi strani!**
 
 # Dodajanje novega šolskega leta
 Znotraj mape `content/dogodki` ustvarimo novo mapo s pravilnim imenom, za šolsko leto 2022 / 2023 naj se mapa imenuje `22_23`. Znotraj ustvarjene mape `22_23` naredimo prazno `_index.md` datoteko. Če želimo naložiti spremljevalno gradivo, ki ni del posamezne delavnice, naredimo znotraj
